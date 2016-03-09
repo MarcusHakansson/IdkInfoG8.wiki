@@ -13,7 +13,7 @@ Vad skulle få dig att titta mer?
 Finns det någon info som skulle kunna hjälpa dig i din studentvardag?
 (vad hade du velat att det stod?)
 
-#Per Bjurnemark
+#Per
 Inget annat än Pers “sunda förnuft” bestämmer skärmarnas innehåll, men han påverkar inte budskapet som sätt upp av de olika organen. Hans institution förmedlar bara kanalen, och just nu speglar skärmamrna i Niagara skärmarna i Student Centrum.  
 ###Vilken typ av info tänker ni att ni vill ge gäster/studenter?
 Anledningen till att det sitter fyra skärmar runt receptionen är att man vill få dit uppmärksamhet så att nyanlända gäster snabbt skall kunna hitta infodesken. Sen vad det var som fick ögonen dit var mindre viktigt. 
@@ -24,7 +24,7 @@ Annars är bildvisningen ganska stel. Kanske en klocka som räknar ner tills nä
 Allt som OK:as av personerna som sitter i receptionen och Per.
 
 
-#Intervju Sara Bjärstorp
+#Intervju Sara
 äger inte rutinerna, admin, 
 ###Din roll
 ansvarig för hela k3 verksamhet. tycker inte ska ha nån roll i hanteringen ,emr statgisk roll. hela högskolan ger en så bra bild som möjligt, nu har det funkat dåligt så därför har jag engagerat mig. programansvariga och lärare ska ha en roll, ett sätt att lägga in. 
@@ -42,14 +42,14 @@ Men den info som verkligen måste ut ska inte vara där på våra skärmar vid r
 att det fanns en ingång , som är enkel att använda,  för lärare. Att det finns ett grafiskt uttryck med finish, och att man har det generiska man kan varva med; citat, bild för människor. mindre om studenthälsan, vilket också är viktigt, men inte det som borde vara i fokus där, inte målet med de skärmarna.. 
 
 
-#Lotta Orban, kommunikationsavdelningen MAH
+#Lotta, kommunikationsavdelningen MAH
 Infoskärmarna är Byggnads- och service ansvar, inte informationsavdelningens, men arbetet pågår med att göra dem till informationsavdelningens ansvar.
 Många olika system finns på Malmö högskola så det är relativt rörigt att styra upp.
-Kontakta Johanna Svensson på kommunikationsavdelningen.
+Kontakta Johanna på kommunikationsavdelningen.
  
 
-#Monadill Alrassai, it-tekniker med ansvar för skärmarna
-Hänvisade till cheferna för avdelningarna för kommunikation (Karin Andersson) och byggnads- och service (Per Bjurnemark).
+#Monadill, it-tekniker med ansvar för skärmarna
+Hänvisade till cheferna för avdelningarna för kommunikation (Karin Andersson) och byggnads- och service (Per).
 Han kan kanske vara till hjälp om vi behöver lösa något tekniskt på plats?
 
 
@@ -60,10 +60,10 @@ Infon får de som jpg-filer som är både text och bild via mejl till receptione
 Receptionen tittar också i MAH:s kalendarium och lägger ut korta texter om det som kan vara intressant och aktuellt.
 På måndagar rensar de ut inaktuell info.
 Studenthälsan kommer med många jpg – och då föreslår de mellan vilka datum de bilderna ska finnas med i rullistan. Men alla olika organ inom MAH kan skicka jpg.
-Prata med Carina Lagerborg.
+Prata med Carina.
 
 
-#Carina Lagerborg, receptionen Studentcentrum och Niagara, MAH
+#Carina, receptionen Studentcentrum och Niagara, MAH
 Informationen ska handla om Malmö högskola.
 Det är Per Bjurnemark, chef för Byggnads- och service, som har ansvaret för skärmarna, fast han har nog ingen större koll på vad som finns på dem. Det är de som jobbar i receptionen som har det och sköter allt med att lägga upp, sortera och organisera rullistor samt styra layouten runt jpg:sen.
 Informationen kommer från personal på MAH. Det rör studenterna, alternativt personalen, eller konferenser.
@@ -76,7 +76,7 @@ Hur de ska göra urval i information och vad syftet är är oklart, inget bestä
 Så här finns utrymme för grafisk profil, riktlinjer i val av info, samt uppsökande av info.]
 
 
-#Johanna Svensson, kommunikatör, MAH
+#Johanna, kommunikatör, MAH
 ###1. Vem lägger upp infon (byggnads- och service har tydligen ansvaret)?
 ###2. Vilken information, och vem bestämmer urvalet?
 ###3. Till vem riktar sig skärmarna egentligen? Vad är syftet?
@@ -101,7 +101,7 @@ Kanske vi kan ta fram ett förslag att använda fram tills informationsavdelning
 Ett litet program som hjälper dem som tar fram informationen (dagens jpg-filer) att skapa grafiskt snygga och korrekta bilder (eller annat format på innehållet) borde kunna vara något vi kan hjälpa till med.
 
 
-#Lars Havander, AB Tabula
+#Lars, AB Tabula
 Spelarna supporterar PNG, JPG/JPEG men konverterar andra format till PNG (förutsatt att du drar in och släpper bilden i ditt projekt).
 Jag har klippt ut lite info från supportsidan enligt nedan.
 Här är länk till sidan:
