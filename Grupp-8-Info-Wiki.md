@@ -13,54 +13,47 @@ Vad skulle få dig att titta mer?
 Finns det någon info som skulle kunna hjälpa dig i din studentvardag?
 (vad hade du velat att det stod?)
 
-##Per Bjurnemark
+#Per Bjurnemark
 Inget annat än Pers “sunda förnuft” bestämmer skärmarnas innehåll, men han påverkar inte budskapet som sätt upp av de olika organen. Hans institution förmedlar bara kanalen, och just nu speglar skärmamrna i Niagara skärmarna i Student Centrum.  
-
 ###Vilken typ av info tänker ni att ni vill ge gäster/studenter?
 Anledningen till att det sitter fyra skärmar runt receptionen är att man vill få dit uppmärksamhet så att nyanlända gäster snabbt skall kunna hitta infodesken. Sen vad det var som fick ögonen dit var mindre viktigt. 
-
 ###Vad anser du vara det största problemet med skärmarna? 
 Att välkomna gäster känner Per att dem är dåliga på. Mer riktad och levande information hade varit bra. Dagliga händelser (och därmed ett system som är snabbt och lätt att uppdatera).
 Annars är bildvisningen ganska stel. Kanske en klocka som räknar ner tills nästa bild hade gjort det mer levande.
-
 ###Vilka ramar har vi att röra oss inom? - Vad kan vi potentiellt visa på skärmarna? Vad kan vi inte?
 Allt som OK:as av personerna som sitter i receptionen och Per.
 
 
-##Intervju Sara Bjärstorp
+#Intervju Sara Bjärstorp
 äger inte rutinerna, admin, 
-
 ###Din roll
 ansvarig för hela k3 verksamhet. tycker inte ska ha nån roll i hanteringen ,emr statgisk roll. hela högskolan ger en så bra bild som möjligt, nu har det funkat dåligt så därför har jag engagerat mig. programansvariga och lärare ska ha en roll, ett sätt att lägga in. 
-
-##Vem är skärmarna till för? Hur vill k3 att skärmarna ska användas
+###Vem är skärmarna till för? Hur vill k3 att skärmarna ska användas
 Det är viktigt att det  ser attraktivt ut, dynamiskt , innehållet, det lit ligger i receptionen, ger jpeg, alla hus är gemensamma. Det finns samtidigt två fakulteter i detta hus, vilka borde vara i fokus, men skärmarna borde ändå följa gemensamma principer, så att det ser enhetligt ut för hela skolan. Samtidigt borde lokal information prioriteras, men en blandning, lokala och offentliga saker bör finnas med.. innehåll som inte är färskvara borde även finnas, för de perioder där inte så mycket händer, så att inte samma saker bara varvas om och om igen. Exempelvis  studentintervju, citat från personer, det är viktigt att det finns människor på slidsen.  
 
 Målgruppen är besökare, semi-interna, alltså som jobbar inom mah men inte just här, många som jobbar i huset. De ska kunna se vad som är på gång på andra instutitioner och här. även högskoleledningen.
 Att notera är placeringen av skärmarna, vid hissen för personal. Besökare från utländska universitet, andra i sverige, samarbetspartners, osv. Fokus bör ligga på att ge känsla av att här händer det grejer. tror att man måste ha någon redaktionsprocess, varumärkesaktivitet,  så att man kan kontrollera. vet inte hur många projekt man kan projicera. de skärmarna är kanske inte rätt ställe för arbete pågående även om det hade varit trevligt att visa. Dessa skärmarna borde visa något med mer finish, behöver inte vara helt färdig och vacker forskning, men något snyggt att visa upp åtminstone.. 
-
-##Vad fungerar idag? Vad fungerar inte?
+###Vad fungerar idag? Vad fungerar inte?
 det går smidigt att lägga upp nåt för dem som vill ha upp något, de bara skickar en bild, men ett bra transparant system hade behövts . strategisk placering.
 Var på ett besök på en designhögskola i umeå, bara på ett möte, men de hade en skärm, där stod det att de var på besök, vilket var trevligt. Detta var inte något som var relevant för de flesta på skolan, men det visade på att här händer det grejer, när det låg bland andra saker.
 
 Men den info som verkligen måste ut ska inte vara där på våra skärmar vid receptionen, det är fel placering. Viktiga saker, men inte brådskande. Kanske är det för många skärmar, intressant att du sa att du aldrig sett dem. . 
-
-##Drömscenario enligt dig?
+###Drömscenario enligt dig?
 att det fanns en ingång , som är enkel att använda,  för lärare. Att det finns ett grafiskt uttryck med finish, och att man har det generiska man kan varva med; citat, bild för människor. mindre om studenthälsan, vilket också är viktigt, men inte det som borde vara i fokus där, inte målet med de skärmarna.. 
 
 
-##Lotta Orban, kommunikationsavdelningen MAH
+#Lotta Orban, kommunikationsavdelningen MAH
 Infoskärmarna är Byggnads- och service ansvar, inte informationsavdelningens, men arbetet pågår med att göra dem till informationsavdelningens ansvar.
 Många olika system finns på Malmö högskola så det är relativt rörigt att styra upp.
 Kontakta Johanna Svensson på kommunikationsavdelningen.
  
 
-##Monadill Alrassai, it-tekniker med ansvar för skärmarna
+#Monadill Alrassai, it-tekniker med ansvar för skärmarna
 Hänvisade till cheferna för avdelningarna för kommunikation (Karin Andersson) och byggnads- och service (Per Bjurnemark).
 Han kan kanske vara till hjälp om vi behöver lösa något tekniskt på plats?
 
 
-##Jonna i receptionen på Niagara
+#Jonna i receptionen på Niagara
 Skärmarna är till för besökare i huset, framför allt studenter.
 Det är receptionen som lägger upp infon.
 Infon får de som jpg-filer som är både text och bild via mejl till receptionen@mah.se , så i praktiken är det receptionen som godkänner infon innan den läggs upp. Ansvaret har dock chefen. Sedan läggs alla jpg-filer i en rullista som snurrar.
@@ -70,7 +63,7 @@ Studenthälsan kommer med många jpg – och då föreslår de mellan vilka datu
 Prata med Carina Lagerborg.
 
 
-##Carina Lagerborg, receptionen Studentcentrum och Niagara, MAH
+#Carina Lagerborg, receptionen Studentcentrum och Niagara, MAH
 Informationen ska handla om Malmö högskola.
 Det är Per Bjurnemark, chef för Byggnads- och service, som har ansvaret för skärmarna, fast han har nog ingen större koll på vad som finns på dem. Det är de som jobbar i receptionen som har det och sköter allt med att lägga upp, sortera och organisera rullistor samt styra layouten runt jpg:sen.
 Informationen kommer från personal på MAH. Det rör studenterna, alternativt personalen, eller konferenser.
@@ -83,11 +76,10 @@ Hur de ska göra urval i information och vad syftet är är oklart, inget bestä
 Så här finns utrymme för grafisk profil, riktlinjer i val av info, samt uppsökande av info.]
 
 
-##Johanna Svensson, kommunikatör, MAH
+#Johanna Svensson, kommunikatör, MAH
 ###1. Vem lägger upp infon (byggnads- och service har tydligen ansvaret)?
 ###2. Vilken information, och vem bestämmer urvalet?
 ###3. Till vem riktar sig skärmarna egentligen? Vad är syftet?
- 
 Ja, det stämmer att pågår ett arbete med informationsskärmarna, och det är krångligare än vad jag trodde från början.
  
 Svar på dina frågor är 1. de som arbetar i receptionerna gör det, förutom på Hälsa och samhälle där en annan anställd, en adjunkt som tidigare jobbade som kommunikatör, har den arbetsuppgiften.
@@ -107,7 +99,7 @@ Kanske vi kan ta fram ett förslag att använda fram tills informationsavdelning
 Ett litet program som hjälper dem som tar fram informationen (dagens jpg-filer) att skapa grafiskt snygga och korrekta bilder (eller annat format på innehållet) borde kunna vara något vi kan hjälpa till med.
 
 
-##Lars Havander, AB Tabula
+#Lars Havander, AB Tabula
 Spelarna supporterar PNG, JPG/JPEG men konverterar andra format till PNG (förutsatt att du drar in och släpper bilden i ditt projekt).
 Jag har klippt ut lite info från supportsidan enligt nedan.
 Här är länk till sidan:
@@ -126,7 +118,7 @@ If the width and height dimensions of the image are not larger than 1280 / 1920 
 ·   	For instance, if you want to display 10 images in a row on a HMP200 set to 1080p (1920x1080), then the images should be resized before importing them, so that the width is not larger than 192 pixels
 
 
-##UTKAST från Informationsavdelningen: Riktlinjer för informationsskärmar på Malmö högskola
+#UTKAST från Informationsavdelningen: Riktlinjer för informationsskärmar på Malmö högskola
  
 1.    Bakgrund
 Informationsskärmar finns uppsatta i allmänna ytor i Malmö högskolas byggnader. Information visas på skärmarna med hjälp av Spinetix, VNC Viewer och x (Orkanen).  Informationen läggs in i xxx.
