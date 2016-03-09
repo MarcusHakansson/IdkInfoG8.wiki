@@ -93,6 +93,8 @@ Vi behöver hitta en balans mellan kontroll och flexibilitet... vårt prio nu ä
  Det skulle vara toppen att få hjälp med mallar, bifogat är några av bilderna som används idag som jag har fått från receptionen. Mer om högskolans grafiska profil som borde följas finns här: http://www.mah.se/grafiskmanual Som det är nu används bara jpg-bilder till skärmarna men enligt företaget som levererar programvaran ska det fungera med andra format också, jag kan skicka info om det separat.
 
 [En presentation av en lägesanalys av skärmarna finns.]
+https://github.com/MarcusHakansson/IdkInfoG8/blob/master/PP_bildska%CC%88rmar.pdf
+
 ###Marianne skriver:
 Nu har vi kommit så långt att vi förstått att det är relativt rörigt och inte särskilt uppstyrt, men att det är på gång. Vi vet också målgruppen och syftet.
 Kanske vi kan ta fram ett förslag att använda fram tills informationsavdelningen tar över? Exempelvis styra upp den grafiska profilen samt göra en mall för de jpg-filer som nu snurrar?
@@ -153,3 +155,12 @@ X-mall eller x-mall används. Skriv korta texter - rubrik och 1-3 rader text. In
 7.	Mål att sträva efter…
 ·  	Att istället för att ha olika system i olika hus ha ett gemensamt
 ·  	Att informationsskärmarna är en integrerad kanal där en redaktör kan välja att publicera lämplig information som produceras på högskolan
+
+###Några exempel-jpg - hur det ser ut idag
+![](https://github.com/MarcusHakansson/IdkInfoG8/blob/master/30%20min%20mindfulness20160122.jpg)
+![](https://github.com/MarcusHakansson/IdkInfoG8/blob/master/Get%20stuff%20done20160114.JPG)
+![](https://github.com/MarcusHakansson/IdkInfoG8/blob/master/Mindfulness%202_20160114.JPG)
+![](https://github.com/MarcusHakansson/IdkInfoG8/blob/master/Sluta%20grubbla20160114.JPG)
+
+
+
