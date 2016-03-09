@@ -100,6 +100,17 @@ Nu har vi kommit så långt att vi förstått att det är relativt rörigt och i
 Kanske vi kan ta fram ett förslag att använda fram tills informationsavdelningen tar över? Exempelvis styra upp den grafiska profilen samt göra en mall för de jpg-filer som nu snurrar?
 Ett litet program som hjälper dem som tar fram informationen (dagens jpg-filer) att skapa grafiskt snygga och korrekta bilder (eller annat format på innehållet) borde kunna vara något vi kan hjälpa till med.
 
+#Fyra studentintervjuer, två tjejer och två killar
+De har inte sett skärmarna och visste inte vilka jag pratade om.
+När jag nämnde Yoga och Mindfullness visste en vilka de var.
+Studenterna efterfrågade ”relevant info”, exempelvis resursbokningen, eller ännu hellre lediga lokaler idag (med kommentaren ”Fast då blir det ju bara en blank sida…”).
+Studentintervjuer tyckte de var mest intressanta för yttre besökare.
+Studentprojekt tyckte de var ”kul” och ”intressant”.
+-Att se vad folk faktiskt gör.
+-På andra program.
+-På ens eget program.
+Info om pågående utställningar i huset.
+
 
 #Lars, AB Tabula
 Spelarna supporterar PNG, JPG/JPEG men konverterar andra format till PNG (förutsatt att du drar in och släpper bilden i ditt projekt).
