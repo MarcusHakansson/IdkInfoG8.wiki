@@ -1,5 +1,5 @@
 **IdkInfoG8**
 * [[Home]]
-* [[Intervjufrågor studenter]]
+* [[Intervjufrågor & Svar]]
 * [[Guard Plugins]]
 * [[Guard alternatives]]
