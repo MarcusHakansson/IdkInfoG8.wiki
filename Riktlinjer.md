@@ -1,0 +1,17 @@
+# Lars, AB Tabula
+Spelarna supporterar PNG, JPG/JPEG men konverterar andra format till PNG (förutsatt att du drar in och släpper bilden i ditt projekt). Jag har klippt ut lite info från supportsidan enligt nedan. Här är länk till sidan: http://support.spinetix.com/wiki/File_import Images PNG and JPG / JPEG images are natively supported by the HMP. When importing other types of images (e.g., GIF, TIF, BMP etc.) into Elementi / HMD, they are actually converted to PNG images (the ".png" extension will be added to the original file name); bypassing the import mechanism will likely result in the image not being displayed. Large images In order to protect the HMP from having to downsize large images on-the-fly upon rendering, Elementi / HMD will proportionally resize those images when they are imported: · for an HMP200 project, the biggest dimension will be reduced to 1920 pixels; · for an HMP130 / HMP100 project, the biggest dimension (either width or height) will be reduced to 1280 pixels; If the importing mechanism is bypassed, then the HMP will downsize those images on-the-fly upon rendering or, if the image is too big, the HMP will either discard the image or even restart. The limits are as following: JPEG - 11184810 pixels/image, PNG & GIF - 4194304 pixels/image. In case of Multiscreen content Elementi 2015 will not downsize the image, but create a multiscreen image that can be used to keep the full resolution of the imported image. Small images If the width and height dimensions of the image are not larger than 1280 / 1920 pixels, then no resizing is done regardless of how the image is used inside the project (e.g., as a full-screen layer or a very small layer). Therefore, when using many small images inside your project and the original images are quite large, it's recommended to reduce the size of those images before importing them to reduce the memory consumption. · For instance, if you want to display 10 images in a row on a HMP200 set to 1080p (1920x1080), then the images should be resized before importing them, so that the width is not larger than 192 pixels
+
+# UTKAST från Informationsavdelningen: Riktlinjer för informationsskärmar på Malmö högskola
+Bakgrund Informationsskärmar finns uppsatta i allmänna ytor i Malmö högskolas byggnader. Information visas på skärmarna med hjälp av Spinetix, VNC Viewer och x (Orkanen). Informationen läggs in i xxx.
+
+Ansvariga Ansvarig utgivare är xxx Ansvariga redaktörer är xxx Här måste vi ta hänsyn till hur publiceringen ska gå till i praktiken och hitta en bra balans mellan arbetsinsats och koll…
+
+Prioritering av material Syftet är att visa vilken verksamhet som pågår på Malmö högskola och i byggnaden. Ø studenter är den primära målgruppen Ø andra besökare är den sekundära målgrupp
+
+Principer för layout på informationssidorna X-mall eller x-mall används. Skriv korta texter - rubrik och 1-3 rader text. Informationen ska hållas aktuell.
+
+Exempel på innehåll • Öppna föreläsningar · Konferenser i huset · Utställningar i huset · Arrangemang som Studentkåren genomför · Breda högskoleövergripande workshops och evenemang för studenter · Evenemang särskilt riktade till studenter i huset · Större studiebesök i huset
+
+Publicera inte: • Privata meddelanden • Reklam • Material (bilder, texter, filmer osv) som är upphovsrättsskyddade
+
+Mål att sträva efter… · Att istället för att ha olika system i olika hus ha ett gemensamt · Att informationsskärmarna är en integrerad kanal där en redaktör kan välja att publicera lämplig information som produceras på högskolan
