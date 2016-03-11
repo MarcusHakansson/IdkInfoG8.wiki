@@ -2,4 +2,4 @@
 * [[Home]]
 * [[Intervjufrågor & Svar]]
 * [[Riktlinjer]]
-* [[Guard alternatives]]
+* [[Ex. Hur det ser ut idag]]
