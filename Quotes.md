@@ -11,3 +11,5 @@
 
 **“If I had asked people what they wanted, they would have said faster horses.”**
 ― Henry Ford
+
+![](http://www.azquotes.com/picture-quotes/quote-if-i-had-asked-people-what-they-wanted-they-would-have-said-faster-horses-henry-ford-34-79-88.jpg)
