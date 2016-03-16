@@ -8,3 +8,6 @@
 
 **"Everything is designed. Few things are designed well."**
 —Brian Reed
+
+**“If I had asked people what they wanted, they would have said faster horses.”**
+― Henry Ford
