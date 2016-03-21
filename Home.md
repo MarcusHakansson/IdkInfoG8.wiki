@@ -6,7 +6,7 @@ This project was developed by Kelly Gelevska, Marianne Bansell, Jakob Håkonsson
 
 **Vision:**
 
-To improv and develop the information on one of the screens outside of the Mah Högskolans reception. 
+To improve and develop the information on one of the screens outside of the Mah Högskolans reception. 
 
 **Goal:**
 
