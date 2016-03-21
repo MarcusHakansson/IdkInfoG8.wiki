@@ -1,9 +1,8 @@
 # Welcome to the IdkInfoG8 wiki!
 Here can you read and follow along in our school work.
 
-**Group members:**
+This project was developed by Kelly Gelevska, Marianne Bansell, Jakob Håkonsson, Mattias Wendt, Marcus Håkansson. We are interaction design students at Malmö University, Sweden.
 
-Kelly Gelevska, Marianne Bansell, Jakob Håkonsson, Mattias Wendt, Marcus Håkansson.
 
 **Vision:**
 
