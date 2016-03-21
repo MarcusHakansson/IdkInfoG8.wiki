@@ -71,8 +71,6 @@ Vi behöver hitta en balans mellan kontroll och flexibilitet... vårt prio nu ä
 
 Det skulle vara toppen att få hjälp med mallar, bifogat är några av bilderna som används idag som jag har fått från receptionen. Mer om högskolans grafiska profil som borde följas finns här: http://www.mah.se/grafiskmanual Som det är nu används bara jpg-bilder till skärmarna men enligt företaget som levererar programvaran ska det fungera med andra format också, jag kan skicka info om det separat.
 
-[En presentation av en lägesanalys av skärmarna finns.] https://github.com/MarcusHakansson/IdkInfoG8/blob/master/PP_bildska%CC%88rmar.pdf
-
 ## Marianne skriver:
 
 Nu har vi kommit så långt att vi förstått att det är relativt rörigt och inte särskilt uppstyrt, men att det är på gång. Vi vet också målgruppen och syftet. Kanske vi kan ta fram ett förslag att använda fram tills informationsavdelningen tar över? Exempelvis styra upp den grafiska profilen samt göra en mall för de jpg-filer som nu snurrar? Ett litet program som hjälper dem som tar fram informationen (dagens jpg-filer) att skapa grafiskt snygga och korrekta bilder (eller annat format på innehållet) borde kunna vara något vi kan hjälpa till med.
