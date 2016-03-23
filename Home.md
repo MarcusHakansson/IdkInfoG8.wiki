@@ -3,6 +3,7 @@ Here can you read and follow along in our school work.
 
 This project was developed by Marcus Håkansson, Marianne Bansell, Jakob Håkonsson, Mattias Wendt and Kelly Gelevska. We are interaction design students at Malmö University, Sweden.
 
+![](https://github.com/MarcusHakansson/IdkInfoG8/blob/master/Infomall_Live1.jpg)
 
 **Vision:**
 
